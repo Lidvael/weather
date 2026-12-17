@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Погода в Минусинске">
+    <meta name="theme-color" content="#0f0c29">
+    <title>Погода</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=34">
+</head>
+<body>
+    <div class="app">
+        <main>
+            <section class="current-weather" id="currentWeather">
+                <div class="current-left">
+                    <div class="current-top">
+                        <div class="current-temp-line">
+                            <span class="current-temp">
+                                <span class="current-temp-value" id="currentTemp">--</span><span class="temp-degree">°</span>
+                            </span>
+                            <div class="today-extremes" aria-label="Диапазон температур на сегодня">
+                                <span class="today-max" id="todayMaxTemp">--°</span>
+                                <span class="today-min" id="todayMinTemp">--°</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="current-desc" id="currentDesc">⏳ -- м/с <span class="wind-max">(-- м/с)</span></div>
+                    <div class="current-icon-bottom">
+                        <div class="current-icon" id="currentIcon">⏳</div>
+                    </div>
+                    <p class="update-time" id="updateTime">обновление...</p>
+                </div>
+                <div class="current-right" id="hourlyScroll">
+                </div>
+            </section>
+
+            <section class="forecast-section">
+                <h2>Прогноз на 7 дней</h2>
+                <div class="forecast-list" id="forecastList"></div>
+            </section>
+        </main>
+        <footer class="footer">
+            <p>Данные: <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a></p>
+        </footer>
+    </div>
+    <script src="app.js?v=25"></script>
+</body>
+</html>
