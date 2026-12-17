@@ -1,6 +1,6 @@
 const LAT = 53.71;
 const LON = 91.69;
-const API = `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,weather_code,wind_speed_10m,is_day&hourly=temperature_2m,wind_speed_10m,weather_code,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FKrasnoyarsk&forecast_days=7`;
+const API = `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,weather_code,wind_speed_10m,is_day&hourly=temperature_2m,wind_speed_10m,weather_code,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FKrasnoyarsk&wind_speed_unit=ms&forecast_days=7`;
 const FETCH_TIMEOUT_MS = 10000;
 const DEBUG_DISPLAY_TEMP = null;
 
@@ -13,11 +13,11 @@ const WMO = {
     48: ['Изморозь','🌫️','🌫️'],
     51: ['Морось','🌦️','🌧️'],
     53: ['Морось','🌦️','🌧️'],
-    55: ['Сильная морось','🌧️','��️'],
+    55: ['Сильная морось','🌧️','🌧️'],
     61: ['Дождь','🌦️','🌧️'],
     63: ['Умеренный дождь','🌧️','🌧️'],
     65: ['Сильный дождь','🌧️','🌧️'],
-    66: ['Ледяной дождь','🌧️','��️'],
+    66: ['Ледяной дождь','🌧️','🌧️'],
     67: ['Ледяной ливень','🌧️','🌧️'],
     71: ['Снег','🌨️','🌨️'],
     73: ['Умеренный снег','🌨️','🌨️'],
